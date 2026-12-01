@@ -949,3 +949,10 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-01T10:03:45Z,sp500_sweep,C,spring,long_call,"[REGIME-FILTERED] Spring at support 117.09 (close 117.12) -- bullish bias, review for a LONG CALL",117.12
 2026-12-01T10:04:45Z,sp500_sweep,DDOG,spring,long_call,"[REGIME-FILTERED] Spring at support 170.50 (close 170.86) -- bullish bias, review for a LONG CALL",170.86
 2026-12-01T10:04:46Z,sp500_sweep,HPE,spring,long_call,"[REGIME-FILTERED] Spring at support 43.38 (close 44.65) -- bullish bias, review for a LONG CALL",44.65
+2026-12-01T10:07:50Z,watchlist,ADBE,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 68% of A, C extended 79% of A)",226.42999
+2026-12-01T10:07:51Z,watchlist,BABA,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 74% of A, C extended 94% of A)",88.029999
+2026-12-01T10:08:51Z,watchlist,MELI,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 64% of A, C extended 149% of A)",1542.0
+2026-12-01T10:09:52Z,watchlist,ZM,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 66% of A, C extended 84% of A)",87.99
+2026-12-01T10:10:50Z,watchlist,AFRM,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 63% of A, C extended 114% of A)",63.02
+2026-12-01T10:10:52Z,watchlist,CRM,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 67% of A, C extended 151% of A)",193.56
+2026-12-01T10:13:52Z,watchlist,MARA,spring,long_call,"[REGIME-FILTERED] Spring at support 5.69 (close 5.77) -- bullish bias, review for a LONG CALL",5.77
