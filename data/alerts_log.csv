@@ -942,3 +942,10 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-11-28T03:26:30Z,sp500_sweep,MRVL,spring,long_call,"[REGIME-FILTERED] Spring at support 132.54 (close 140.54) -- bullish bias, review for a LONG CALL",140.53999
 2026-11-28T03:27:29Z,sp500_sweep,CRWD,spring,long_call,"[REGIME-FILTERED] Spring at support 213.22 (close 217.20) -- bullish bias, review for a LONG CALL",217.2
 2026-11-28T03:29:35Z,watchlist,NFLX,lpsy,long_put,"Last Point of Supply @ 61.39 -- bearish bias, review for a LONG PUT",60.93
+2026-12-01T09:59:45Z,sp500_sweep,COST,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,1079.72998
+2026-12-01T10:00:45Z,sp500_sweep,ORCL,spring,long_call,"[REGIME-FILTERED] Spring at support 109.21 (close 110.44) -- bullish bias, review for a LONG CALL",110.44
+2026-12-01T10:01:45Z,sp500_sweep,PLTR,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,168.39
+2026-12-01T10:02:45Z,sp500_sweep,WFC,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,81.39
+2026-12-01T10:03:45Z,sp500_sweep,C,spring,long_call,"[REGIME-FILTERED] Spring at support 117.09 (close 117.12) -- bullish bias, review for a LONG CALL",117.12
+2026-12-01T10:04:45Z,sp500_sweep,DDOG,spring,long_call,"[REGIME-FILTERED] Spring at support 170.50 (close 170.86) -- bullish bias, review for a LONG CALL",170.86
+2026-12-01T10:04:46Z,sp500_sweep,HPE,spring,long_call,"[REGIME-FILTERED] Spring at support 43.38 (close 44.65) -- bullish bias, review for a LONG CALL",44.65
