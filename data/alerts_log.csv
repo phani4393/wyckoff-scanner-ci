@@ -956,3 +956,7 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-01T10:10:50Z,watchlist,AFRM,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 63% of A, C extended 114% of A)",63.02
 2026-12-01T10:10:52Z,watchlist,CRM,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 67% of A, C extended 151% of A)",193.56
 2026-12-01T10:13:52Z,watchlist,MARA,spring,long_call,"[REGIME-FILTERED] Spring at support 5.69 (close 5.77) -- bullish bias, review for a LONG CALL",5.77
+2026-12-02T16:49:40Z,sp500_sweep,LLY,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,1376.93994
+2026-12-02T16:52:41Z,sp500_sweep,PG,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,172.020004
+2026-12-02T16:53:40Z,sp500_sweep,MRK,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,141.10001
+2026-12-02T16:56:41Z,sp500_sweep,SMCI,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,25.63
