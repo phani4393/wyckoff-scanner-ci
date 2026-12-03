@@ -967,3 +967,6 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-03T21:06:57Z,sp500_sweep,CRM,spring,long_call,"Spring at support 179.92 (close 182.86) -- bullish bias, review for a LONG CALL",182.86
 2026-12-03T21:06:57Z,sp500_sweep,NOW,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,90.040001
 2026-12-03T21:07:55Z,sp500_sweep,CRWD,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,239.25
+2026-12-03T21:11:40Z,watchlist,CRM,spring,long_call,"Spring at support 179.92 (close 182.86) -- bullish bias, review for a LONG CALL",182.86
+2026-12-03T21:12:40Z,watchlist,MDB,lpsy,long_put,"[REGIME-FILTERED] Last Point of Supply @ 281.73 -- bearish bias, review for a LONG PUT",260.005
+2026-12-03T21:12:42Z,watchlist,CRWV,abc,long_call,"ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 73% of A, C extended 103% of A)",54.61
