@@ -974,3 +974,14 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-04T10:41:55Z,sp500_sweep,JPM,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,320.91
 2026-12-04T10:43:56Z,sp500_sweep,MS,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,173.73
 2026-12-04T10:48:01Z,sp500_sweep,ADBE,spring,long_call,"Spring at support 216.95 (close 217.81) -- bullish bias, review for a LONG CALL",217.81
+2026-12-04T10:46:50Z,watchlist,ADBE,spring,long_call,"Spring at support 216.95 (close 217.81) -- bullish bias, review for a LONG CALL",217.81
+2026-12-04T10:46:50Z,watchlist,AMD,abc,long_call,"ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 75% of A, C extended 87% of A)",490.42999
+2026-12-04T10:47:50Z,watchlist,GRPN,abc,long_call,"ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 38% of A, C extended 111% of A)",10.73
+2026-12-04T10:49:51Z,watchlist,OKTA,upthrust,long_put,"[REGIME-FILTERED] Upthrust at resistance 235.00 (close 232.17) -- bearish bias, review for a LONG PUT",232.17
+2026-12-04T10:50:50Z,watchlist,CRM,spring,long_call,"Spring at support 179.92 (close 182.88) -- bullish bias, review for a LONG CALL",182.88
+2026-12-04T10:50:51Z,watchlist,ORCL,abc,long_call,"ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 54% of A, C extended 103% of A)",107.69
+2026-12-04T10:51:50Z,watchlist,RKLB,abc,long_call,"ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 71% of A, C extended 76% of A)",60.13
+2026-12-04T10:51:51Z,watchlist,MDB,lpsy,long_put,"[REGIME-FILTERED] Last Point of Supply @ 281.73 -- bearish bias, review for a LONG PUT",260.019989
+2026-12-04T10:51:51Z,watchlist,MU,abc,long_call,"ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 72% of A, C extended 108% of A)",761.099976
+2026-12-04T10:52:50Z,watchlist,CRWV,abc,long_call,"ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 73% of A, C extended 103% of A)",54.62
+2026-12-04T10:52:53Z,watchlist,MARA,abc,long_call,"ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 68% of A, C extended 117% of A)",5.82
