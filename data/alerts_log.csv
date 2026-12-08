@@ -987,3 +987,5 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-04T10:52:53Z,watchlist,MARA,abc,long_call,"ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 68% of A, C extended 117% of A)",5.82
 2026-12-05T02:56:21Z,sp500_sweep,TSLA,upthrust,long_put,"Upthrust at resistance 414.23 (close 410.65) -- bearish bias, review for a LONG PUT",410.64999
 2026-12-05T03:06:22Z,sp500_sweep,DDOG,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,186.53999
+2026-12-08T07:07:07Z,sp500_sweep,MSFT,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,458.57001
+2026-12-08T07:13:08Z,sp500_sweep,RTX,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,203.16
