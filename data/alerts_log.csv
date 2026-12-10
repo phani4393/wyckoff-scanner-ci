@@ -1004,3 +1004,5 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-10T09:44:56Z,sp500_sweep,BAC,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,46.44
 2026-12-10T09:45:56Z,sp500_sweep,ORCL,spring,long_call,"[REGIME-FILTERED] Spring at support 99.34 (close 99.35) -- bullish bias, review for a LONG CALL",99.35
 2026-12-10T09:47:57Z,sp500_sweep,AXP,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,311.72
+2026-12-10T09:55:39Z,watchlist,ADBE,sow,long_put,"Sign of Weakness (breakdown held) @ 216.95 -- bearish bias, review for a LONG PUT",208.10001
+2026-12-10T10:01:39Z,watchlist,MARA,spring,long_call,"[REGIME-FILTERED] Spring at support 4.92 (close 5.52) -- bullish bias, review for a LONG CALL",5.52
