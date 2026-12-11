@@ -1292,3 +1292,6 @@ logged_at,sym,setup,direction,day_offset,check_date,cumulative_return_pct,trend
 2026-12-04T10:52:53Z,MARA,abc,long_call,3,2026-12-09,8.661,STRONGER
 2026-12-04T10:50:51Z,ORCL,abc,long_call,3,2026-12-09,1.877,STRONGER
 2026-12-04T10:51:50Z,RKLB,abc,long_call,3,2026-12-09,3.808,STRONGER
+2026-12-09T05:58:23Z,SMCI,spring,long_call,1,2026-12-10,-6.284,WEAKER
+2026-12-09T05:57:24Z,ADBE,spring,long_call,1,2026-12-10,-1.961,WEAKER
+2026-12-09T05:52:22Z,JPM,spring,long_call,1,2026-12-10,-3.041,WEAKER
