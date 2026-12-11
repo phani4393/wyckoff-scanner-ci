@@ -1011,3 +1011,4 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-11T10:58:00Z,sp500_sweep,CSCO,upthrust,long_put,"Upthrust at resistance 118.65 (close 116.08) -- bearish bias, review for a LONG PUT",116.080002
 2026-12-11T10:59:01Z,sp500_sweep,PG,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,173.73
 2026-12-11T11:01:00Z,sp500_sweep,GEV,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,691.76001
+2026-12-11T11:08:55Z,watchlist,OKTA,abc,long_put,"ABC correction complete, bearish (C up, expect resumption down) -- review for a LONG PUT (B retraced 66% of A, C extended 75% of A)",196.28
