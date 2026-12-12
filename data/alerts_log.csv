@@ -1019,3 +1019,4 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-12T11:14:56Z,sp500_sweep,HD,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,346.019989
 2026-12-12T11:14:56Z,sp500_sweep,PM,spring,long_call,"[REGIME-FILTERED] Spring at support 179.32 (close 179.46) -- bullish bias, review for a LONG CALL",179.46001
 2026-12-12T11:16:56Z,sp500_sweep,ADBE,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,207.89
+2026-12-12T11:29:14Z,watchlist,SHOP,bc,long_put,"Buying Climax @ 161.28 -- bearish bias, review for a LONG PUT",161.28
