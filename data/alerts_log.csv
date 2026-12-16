@@ -1035,3 +1035,8 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-15T15:38:38Z,watchlist,ADBE,lpsy,long_put,"Last Point of Supply @ 216.95 -- bearish bias, review for a LONG PUT",204.92999
 2026-12-15T15:41:39Z,watchlist,CME,abc,long_put,"ABC correction complete, bearish (C up, expect resumption down) -- review for a LONG PUT (B retraced 43% of A, C extended 92% of A)",315.01001
 2026-12-15T15:42:38Z,watchlist,ORCL,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 54% of A, C extended 117% of A)",98.6
+2026-12-16T09:33:14Z,sp500_sweep,CSCO,upthrust,long_put,"Upthrust at resistance 118.65 (close 118.44) -- bearish bias, review for a LONG PUT",118.44
+2026-12-16T09:35:14Z,sp500_sweep,GS,spring,long_call,"[REGIME-FILTERED] Spring at support 772.74 (close 773.76) -- bullish bias, review for a LONG CALL",773.76001
+2026-12-16T09:35:15Z,sp500_sweep,PANW,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,439.64001
+2026-12-16T09:36:15Z,sp500_sweep,DELL,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,298.29999
+2026-12-16T09:38:14Z,sp500_sweep,CRWD,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,231.75
