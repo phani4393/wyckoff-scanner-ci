@@ -1050,3 +1050,4 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-17T01:53:20Z,sp500_sweep,WFC,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,74.24
 2026-12-17T01:54:20Z,sp500_sweep,C,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,105.46
 2026-12-17T01:55:21Z,sp500_sweep,SMCI,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,23.040001
+2026-12-17T01:55:40Z,watchlist,GOOGL,spring,long_call,"[REGIME-FILTERED] Spring at support 262.73 (close 266.00) -- bullish bias, review for a LONG CALL",266.0
