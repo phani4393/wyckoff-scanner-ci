@@ -1057,3 +1057,9 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-18T00:42:28Z,sp500_sweep,MRK,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,137.89
 2026-12-18T00:43:29Z,sp500_sweep,AXP,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,298.12
 2026-12-18T00:44:29Z,sp500_sweep,CRM,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,159.24001
+2026-12-19T00:32:20Z,sp500_sweep,WMT,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,121.78
+2026-12-19T00:33:20Z,sp500_sweep,JNJ,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,254.11
+2026-12-19T00:36:21Z,sp500_sweep,PM,spring,long_call,"[REGIME-FILTERED] Spring at support 179.32 (close 180.94) -- bullish bias, review for a LONG CALL",180.94
+2026-12-19T00:37:20Z,sp500_sweep,WFC,spring,long_call,"[REGIME-FILTERED] Spring at support 78.20 (close 78.40) -- bullish bias, review for a LONG CALL",78.4
+2026-12-19T00:37:21Z,sp500_sweep,AXP,spring,long_call,"[REGIME-FILTERED] Spring at support 300.90 (close 302.22) -- bullish bias, review for a LONG CALL",302.22
+2026-12-19T00:38:20Z,sp500_sweep,C,spring,long_call,"[REGIME-FILTERED] Spring at support 109.99 (close 110.44) -- bullish bias, review for a LONG CALL",110.44
