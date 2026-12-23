@@ -1071,3 +1071,9 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-22T02:48:19Z,sp500_sweep,NOW,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,78.59
 2026-12-22T02:48:19Z,sp500_sweep,ADBE,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,202.61
 2026-12-22T02:49:19Z,sp500_sweep,DDOG,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,204.14
+2026-12-23T01:28:23Z,sp500_sweep,CSCO,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,130.62
+2026-12-23T01:29:24Z,sp500_sweep,ORCL,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,118.059998
+2026-12-23T01:30:24Z,sp500_sweep,PLTR,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,205.75
+2026-12-23T01:30:24Z,sp500_sweep,MRK,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,136.19
+2026-12-23T01:31:24Z,sp500_sweep,TXN,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,291.85999
+2026-12-23T01:33:24Z,sp500_sweep,HPE,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,48.53
