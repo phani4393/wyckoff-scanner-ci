@@ -1082,3 +1082,5 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-24T01:32:53Z,sp500_sweep,LRCX,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,181.28
 2026-12-24T01:35:53Z,sp500_sweep,AXP,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,302.54001
 2026-12-24T01:36:53Z,sp500_sweep,ADBE,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,205.059998
+2026-12-24T01:47:05Z,watchlist,ADBE,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 68% of A, C extended 111% of A)",205.059998
+2026-12-24T01:53:05Z,watchlist,MARA,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 68% of A, C extended 128% of A)",4.77
