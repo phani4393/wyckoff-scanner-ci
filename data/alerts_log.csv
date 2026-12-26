@@ -1086,3 +1086,5 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-24T01:53:05Z,watchlist,MARA,abc,long_call,"[REGIME-FILTERED] ABC correction complete, bullish (C down, expect resumption up) -- review for a LONG CALL (B retraced 68% of A, C extended 128% of A)",4.77
 2026-12-25T01:21:21Z,sp500_sweep,GOOGL,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,292.91
 2026-12-25T01:28:22Z,sp500_sweep,CRM,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,156.67
+2026-12-26T01:12:51Z,sp500_sweep,GOOGL,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,292.91
+2026-12-26T01:19:52Z,sp500_sweep,CRM,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,156.67
