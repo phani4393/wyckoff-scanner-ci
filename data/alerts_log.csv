@@ -1088,3 +1088,5 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-25T01:28:22Z,sp500_sweep,CRM,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,156.67
 2026-12-26T01:12:51Z,sp500_sweep,GOOGL,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,292.91
 2026-12-26T01:19:52Z,sp500_sweep,CRM,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,156.67
+2026-12-29T03:47:47Z,sp500_sweep,PANW,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,500.10999
+2026-12-29T03:47:47Z,sp500_sweep,NFLX,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,64.6
