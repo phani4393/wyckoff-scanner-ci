@@ -1353,3 +1353,5 @@ logged_at,sym,setup,direction,day_offset,check_date,cumulative_return_pct,trend
 2026-12-24T01:53:05Z,MARA,abc,long_call,1,2026-12-28,1.02,STRONGER
 2026-12-24T01:47:05Z,ADBE,abc,long_call,2,2026-12-29,-2.05,WEAKER
 2026-12-24T01:53:05Z,MARA,abc,long_call,2,2026-12-29,-3.265,WEAKER
+2026-12-24T01:47:05Z,ADBE,abc,long_call,3,2026-12-30,-3.588,WEAKER
+2026-12-24T01:53:05Z,MARA,abc,long_call,3,2026-12-30,-8.776,WEAKER
