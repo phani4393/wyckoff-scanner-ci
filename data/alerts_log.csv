@@ -1094,3 +1094,16 @@ logged_at,source,sym,setup,direction,thesis,underlying
 2026-12-30T01:56:00Z,sp500_sweep,AMAT,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,298.040009
 2026-12-30T01:59:01Z,sp500_sweep,DELL,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,357.17999
 2026-12-30T02:01:00Z,sp500_sweep,DDOG,weis_wave,,Weis Wave volume-exhaustion flag on new down wave -- context only,195.039993
+2026-12-31T01:43:30Z,sp500_sweep,AMZN,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,271.84
+2026-12-31T01:44:30Z,sp500_sweep,WMT,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,123.3
+2026-12-31T01:45:29Z,sp500_sweep,JPM,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,308.22
+2026-12-31T01:45:30Z,sp500_sweep,XOM,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,161.77
+2026-12-31T01:46:30Z,sp500_sweep,BAC,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,46.7
+2026-12-31T01:46:30Z,sp500_sweep,AMAT,spring,long_call,"[REGIME-FILTERED] Spring at support 289.47 (close 291.13) -- bullish bias, review for a LONG CALL",291.13
+2026-12-31T01:47:30Z,sp500_sweep,KO,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,94.11
+2026-12-31T01:48:30Z,sp500_sweep,HD,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,324.48999
+2026-12-31T01:48:30Z,sp500_sweep,MRK,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,137.2
+2026-12-31T01:48:30Z,sp500_sweep,PM,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,184.48
+2026-12-31T01:49:30Z,sp500_sweep,WFC,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,78.48
+2026-12-31T01:50:30Z,sp500_sweep,LIN,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,506.26999
+2026-12-31T01:50:30Z,sp500_sweep,C,weis_wave,,Weis Wave volume-exhaustion flag on new up wave -- context only,110.635
